@@ -41,7 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Run a one-line script
-        run: deploymnt!
+        run: echo Start deployment!
       - name: Run a multi-line script
         run: |
           echo Some post deployment actions,
